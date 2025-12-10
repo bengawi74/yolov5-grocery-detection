@@ -1,5 +1,5 @@
-YOLOv5 grocery object detection system with full training workflow, evaluation metrics (precision, recall, mAP), and visualized predictions.
-
+A complete object detection project using YOLOv5 to identify grocery items from images.
+This project includes dataset preparation, model training, evaluation (precision, recall, mAP), and visualized predictions—built as part of my Applied AI Solutions Development program at George Brown College.
 ---
 
 ## Project Goals
