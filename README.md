@@ -1,9 +1,4 @@
-# YOLOv5 Grocery Object Detection – Math/ML Project
-
-This project is part of my Applied AI Solutions Development program at George Brown College.  
-I used YOLOv5 to detect grocery items in images and focused mainly on understanding and explaining evaluation metrics such as precision, recall, and mAP.
-
-The notebooks in this repository show how I set up the dataset, trained the model, and analyzed the results.
+YOLOv5 grocery object detection system with full training workflow, evaluation metrics (precision, recall, mAP), and visualized predictions.
 
 ---
 
